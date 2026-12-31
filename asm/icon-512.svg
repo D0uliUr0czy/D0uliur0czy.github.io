@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#159f91"/><stop offset="1" stop-color="#a8e5d9"/></linearGradient></defs>
+<rect width="512" height="512" rx="92" fill="url(#g)"/><path d="M0 390h512v122H0z" fill="#05090b"/>
+<g fill="#071312"><path d="M145 280h222c17 0 30 13 30 30v72H115v-72c0-17 13-30 30-30zm18-83h186l26 78H137l26-78zm29-24 18-35h91l18 35h-32l-7-14h-49l-7 14z"/>
+<circle cx="177" cy="318" r="19" fill="#8ddbd0"/><circle cx="335" cy="318" r="19" fill="#8ddbd0"/>
+<path d="M360 110l14 8 20-10 15 15-10 20 8 14-8 17 10 20-15 15-20-10-14 8-17-8-20 10-15-15 10-20-8-17 8-14-10-20 15-15 20 10 17-8zm-8 33a25 25 0 1 0 0 50 25 25 0 0 0 0-50z"/></g>
+<text x="256" y="462" text-anchor="middle" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="3" fill="#fff">AUTO SERVICE</text></svg>
